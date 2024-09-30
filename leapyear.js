@@ -7,3 +7,14 @@ function isLeapYear(year) {
 }
 console.log(isLeapYear(2020)); // true
 console.log(isLeapYear(2019)); // false
+
+
+
+
+// or
+
+function leapyear(year)
+{
+    return (year%100 === 0)? (year % 400 ===0) : (year % 4 === 0);
+}
+console.log(leapyear(2020))
