@@ -1,52 +1,39 @@
-//relational operators
+// Relational Operators
+let a = 10; // declare variable a
+console.log("Relational Operators:");
+console.log("a > 5:", a > 5);
+console.log("a < 5:", a < 5);
+console.log("a == 10:", a == 10);
+console.log("a != 10:", a != 10);
 
+// Increment/Decrement Operators
+let b = 20; // declare variable b
+console.log("Increment/Decrement Operators:");
+console.log("a++:", a++);
+console.log("a:", a);
+console.log("b--:", b--);
+console.log("b:", b);
 
-//  <,>,<=,>=,=,==,!=
+// Shorthand Operators
+let x = 10;
+console.log("Shorthand Operators:");
+x += 5;
+console.log("x += 5:", x);
+x -= 3;
+console.log("x -= 3:", x);
+x *= 2;
+console.log("x *= 2:", x);
 
+// Logical Operators
+console.log("Logical Operators:");
+console.log("a > 5 && b > 20:", a > 5 && b > 20);
+console.log("a > 5 || b > 20:", a > 5 || b > 20);
+console.log("!(a > 5):", !(a > 5));
 
-a=10
-b=20
-console.log("output:",a+b)
-
-
-
-
-//increment   //decrement
-//a++//a=a+1
-
-//b--////b=b-1
-
-
-null=20
-console.log("no1",++null)////////left ++ = add///// right ++ only add after next step//
-
-
-
-
-//short hand operators
-
-//+=   //  -=  //  *=
-
-
-
-///logical operators
-
-// AND /// OR // NOT
-
-
-a=10
-b=20
-console.log("AND",a>5&&b>20)
-
-
-//or
-
-console.log("AND",a>5||b>20)
-
-//not
-console.log(!(a>5))
-
-
-
-// decesion making statements
-//if  ///  ifelse//  else
+// Decision-Making Statements
+console.log("Decision-Making Statements:");
+if (a > 5) {
+  console.log("a is greater than 5");
+} else {
+  console.log("a is less than or equal to 5");
+}
