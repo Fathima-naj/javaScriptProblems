@@ -18,3 +18,5 @@ function checkPrime(num) {
 }
 checkPrime(4);
 checkPrime(5);
+
+//////////////////////////

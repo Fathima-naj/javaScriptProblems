@@ -15,3 +15,5 @@ function printCrossPattern(n){
 }
 
 printCrossPattern(5);
+
+

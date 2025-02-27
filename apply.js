@@ -21,6 +21,7 @@ console.log(person.fullName.apply(person1))
 
 
 
+
 // The Difference Between call() and apply()
 // The difference is:
 
@@ -47,3 +48,10 @@ const person6 = {
 }
 
 console.log(person5.fullName.apply(person6, ["Oslo", "Norway"]))
+
+
+
+
+
+
+

@@ -7,7 +7,6 @@ const db =
 
 // function to check account number, if acc no in db then return true else false? 
 
-
 function accexist(accno){
     return db.some(x => x.accno === accno);
 };
@@ -18,6 +17,11 @@ console.log(accexist(1005));
 // The some method returns true if atleast one element
 
 
+
+
+
+// function to output access granted 
+// if account number and password in db else permission denied ?
 
 function exist(accno, password){
     for (let user of db){
@@ -33,4 +37,3 @@ function exist(accno, password){
 console.log(exist(1001, 1234));
 console.log(exist(1005, 1444));
 
-/////////////////////////////////////////

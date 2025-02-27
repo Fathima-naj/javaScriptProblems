@@ -4,3 +4,4 @@ function Myfunc(numbers){
     return numbers.map(number => number*2);
 }
 console.log(Myfunc([1,2,3]))
+

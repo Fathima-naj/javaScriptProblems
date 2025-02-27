@@ -1,7 +1,5 @@
 //Convert and display all letters in to capital & lowercase
 
-str = "hellowee"
-console.log(Array.from(str).map(char=>char.toUpperCase.join))
 
 //upper case
 

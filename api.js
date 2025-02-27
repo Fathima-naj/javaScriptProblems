@@ -95,39 +95,86 @@ country=[
         }
       ],
       "cioc": "PER",
-      "independent": true
-    }
-  ]
+      "independent":true
+}
+]
 
 // What is the capital of the country?
-console.log(country.forEach(e => console.log(e.capital)));
+
+console.log(country.forEach(e => console.log(e.capital)));  // lima
+
+
+
 
 // What is the country name?
-console.log(country.map(e => e.name));
+
+console.log(country.map(e => e.name));   // array ['']
+
+
+
+
 
 // What is the capital of the first country?
 
-console.log(country.map(e => e.capital));
+console.log(country.map(e => e.capital));  /// [ 'Lima' ]
+
+
+
+
+
+
 
 //What is the population of the first country
 
-console.log(country.map(e => e.population));
+console.log(country.map(e => e.population));   // [ 32971846 ]
+
+
+
+
+
 
 
 //What are the borders of the first country
 
-console.log(country.map(e => e.borders));
+console.log(country.map(e => e.borders));  //  [ [ 'BOL', 'BRA', 'CHL', 'COL', 'ECU' ] ]
+
+
+
+
 
 //What are the currencies of the first country
-console.log(country.map(e => e.currencies));
+
+console.log(country.map(e => e.currencies));     
+                //// [ [ { code: 'PEN', name: 'Peruvian sol', symbol: 'S/.' } ] ]
+
+
+
 
 //What is the symbol of first currency of the first country
-console.log(country.map(e => e.currencies[0].symbol));
 
-//What are the languages of each country
-console.log(country.map(e => e.languages));
+console.log(country.map(e => e.currencies[0].symbol));   ///  [ 'S/.' ]
+
+
+
+
+
+
+
+//What are the languages of each country  
+console.log(country.map(e => e.languages));  
+      /// [ [ { iso639_1: 'es', iso639_2: 'spa', name: 'Spanish', nativeName: 'Español' } ] ]
+
+
+
+
 
 //What is the name of the first language of the first country
 a = country[0].languages;
-b = a.name;
-console.log(a[0].name);
+console.log(a[0].name); // Outputs: "Spanish"
+
+
+
+
+// The zero index (0) is used to access the first element
+//  in both the country array and the languages array.
+//a[0].name: Accesses the name property of the first language object, which is "Spanish".

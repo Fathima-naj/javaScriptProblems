@@ -20,6 +20,11 @@ var mapping = fil.map(num => num ** 2)
 console.log(mapping)
 
 
+
+
+
+
+
 //the sum of the following n square the numbers divisible by 5
 
 //sum

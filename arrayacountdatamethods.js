@@ -93,36 +93,75 @@ accounts = [{
             amount: 13000,
             msg: 'Car Loan',
             mode: 'PhonePay'
-        }
-    ]
+}
+]
 }
 ]
 
-/// total number of accounts
+
+
+
+
+
+
+/// find total number of accounts ?
 console.log("total number of accouts",accounts.length)
 
 
-// Print account details whose account type is savings
+
+
+
+
+
+
+
+
+// Print account details whose account type is savings ?
 console.log(accounts.filter(data=>data.ac_type=="savings").forEach(e=>console.log(e)))
+
+
+
+
+
 
 
 //Print balance of the account number 1003
 console.log(accounts.find(data=>data.acno==1003).balance)
 
 
+
+
+
+
 //print all gpay transactions
 console.log(accounts.map(data=>data.transaction).flat().filter(t=>t.mode=="gpay"))
+
+
+
+
+
 
 
 //Print all transactions whose amount>10000
 console.log(accounts.map(data=>data.transaction).flat().filter(t=>t.amount>10000))
 
 
+
+
+
+
 //print debit transactions of acc no  1000
 const debitTransactions = accounts.filter(d => d.acno === 1000).map(d => d.transaction);
 console.log(debitTransactions);
 
+// 2nd way
 //console.log(accounts.find(d => d.acno ===1000).transaction);
 
+
+
+
+
+
+
 //print transaction history of 1005
-console.log(accounts.find(d=>d.acno === 1005).transaction);
+console.log(accounts.find(d => d.acno === 1005).transaction);

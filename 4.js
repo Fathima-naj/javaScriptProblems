@@ -1,4 +1,4 @@
-// Create an array and rremove an item from it?
+// Create an array and remove an item from it?
 
 
 

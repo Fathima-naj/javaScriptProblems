@@ -26,6 +26,10 @@ emp.printemployee()
 
 
 
+
+
+
+
 // create class for students(roll no,name,grade,result)
 // print student name,roll no,pass/failed
 

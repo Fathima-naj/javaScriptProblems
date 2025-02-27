@@ -1,8 +1,8 @@
 //Check if an element exists in an array
 
-var army=[10,14,2,3,5];
+var army=[10,14,7,3,5];
 
-if(army.indexOf(2) !== -1)
+if(army.indexOf(7) !== -1)         // 2 ! == -1
 {
     console.log("Yes, the value exists!")
 }

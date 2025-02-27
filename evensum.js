@@ -19,7 +19,6 @@ console.log(sum);
 
 
 
-
 //print numbers in reverse from 50 onwards
 
 //initialize an empty array

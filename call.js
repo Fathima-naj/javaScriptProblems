@@ -29,8 +29,6 @@ console.log(person.fullName.call(person2))
 
 
 
-
-
 //The call() method with Arguments
 
 //The call() method can accept arguments:
@@ -47,3 +45,5 @@ const person6 = {
 }
 
 console.log(person5.fullName.call(person6, "Oslo", "Norway"))
+
+
