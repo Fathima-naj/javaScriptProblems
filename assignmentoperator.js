@@ -5,11 +5,15 @@
 // === strictly equalto
 
 
+
 //assignment operator// =
 var a1 = 2;
 var b1 = 5;
 var c1 = a1 + b1;
 console.log(c1)
+
+
+
 
 // == equalto equalto
 let a = 10;
@@ -28,6 +32,8 @@ console.log(b != c);
 console.log(a != b);
 //output:false
 
+
+
 //=== strictly equalto
 let a2 = 10;
 let b2 = '10';
@@ -37,3 +43,5 @@ console.log(a2 === b2);
 
 console.log(a2 === c2);
 //output:true;
+
+

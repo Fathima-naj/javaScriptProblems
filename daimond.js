@@ -1,28 +1,51 @@
-/// diamond star pattern
+// daimond star pattern
 
-let n = 5;
-// Upside pyramid
-for(let i = 1; i <= n; i++){
-    // printing spaces
-    for(let j=1; j<=n-i; j++){
-        process.stdout.write(' ')
+function printDiamond(n) {
+    // Upper part of the diamond (including the middle row)
+    for (let i = 1; i <= n; i += 2) {
+        let spaces = " ".repeat((n - i) / 2);
+        let stars = "*".repeat(i);
+        console.log(spaces + stars + spaces);
     }
-    // printing star
-    for(let k =0;k < 2 * i - 1; k++){
-        process.stdout.write('*')
+
+    // Lower part of the diamond
+    for (let i = n - 2; i >= 1; i -= 2) {
+        let spaces = " ".repeat((n - i) / 2);
+        let stars = "*".repeat(i);
+        console.log(spaces + stars + spaces);
     }
-    console.log();
 }
 
-// Downside pyramid
-for(let i = 1; i<=n-1;i++){
-    // printing spaces
-    for(let j = 0;j < i; j++){
-        process.stdout.write(' ');
-    }
-    // printing star
-    for(let k = (n - i) * 2 - 1; k > 0; k--){
-        process.stdout.write('*');
-    }
-    console.log();
-}
+printDiamond(9);  // Change the number to adjust the size
+
+
+
+
+
+
+
+// First Loop (Upper Half)
+// Runs for i = 1, 3, 5, 7, 9
+
+// i	Spaces ((n-i)/2)	Stars (* repeated i times)	Output Row
+// 1	" ".repeat(4)	    "*".repeat(1)	            *
+// 3	" ".repeat(3)	    "*".repeat(3)	            ***
+// 5	" ".repeat(2)	   "*".repeat(5)	            *****
+// 7	" ".repeat(1)	   "*".repeat(7)	            *******
+// 9	" ".repeat(0)	   "*".repeat(9)	            *********
+
+
+
+
+
+
+
+
+// Second Loop (Lower Half)
+// Runs for i = 7, 5, 3, 1
+
+// i	Spaces ((n-i)/2)	Stars (* repeated i times)	Output Row
+// 7	" ".repeat(1)	  "*".repeat(7)	                *******
+// 5	" ".repeat(2)	  "*".repeat(5)	                 *****
+// 3	" ".repeat(3)	  "*".repeat(3)	                   ***
+// 1	" ".repeat(4)	  "*".repeat(1)	                    *

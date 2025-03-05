@@ -35,9 +35,9 @@ emp.printemployee()
 
 
 class students{
-    setstudents(roll,name,grade,result){
-        this.roll =roll,
+    setstudents(name,roll,grade,result){
         this.name =name,
+        this.roll =roll,
         this.grade =grade,
         this.result =result
     }
