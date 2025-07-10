@@ -106,6 +106,8 @@ console.log(country.forEach(e => console.log(e.capital)));  // lima
 
 
 
+
+
 // What is the country name?
 
 console.log(country.map(e => e.name));   // array ['']
@@ -150,6 +152,11 @@ console.log(country.map(e => e.currencies));
 
 
 
+
+
+
+
+
 //What is the symbol of first currency of the first country
 
 console.log(country.map(e => e.currencies[0].symbol));   ///  [ 'S/.' ]
@@ -162,7 +169,10 @@ console.log(country.map(e => e.currencies[0].symbol));   ///  [ 'S/.' ]
 
 //What are the languages of each country  
 console.log(country.map(e => e.languages));  
+
       /// [ [ { iso639_1: 'es', iso639_2: 'spa', name: 'Spanish', nativeName: 'Español' } ] ]
+
+
 
 
 

@@ -6,3 +6,7 @@ function check(n) {
   
   console.log(check(4));  // Output: "even"
   console.log(check(3));  // Output: "odd"
+
+
+
+

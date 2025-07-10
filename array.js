@@ -24,3 +24,17 @@ console.log(abc)
 //unshift
 abc.unshift("me")
 console.log("after unshifting",abc)
+
+
+
+
+
+
+
+
+
+
+
+////////////////////
+///////////////////
+////////////////////

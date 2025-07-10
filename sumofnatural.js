@@ -7,3 +7,6 @@ function findSum(n) {
     return sum;
  }
  console.log(findSum(5));
+
+ // 1, 2, 3, 4 ,5 
+ // 1+2+3+4+5 = 15

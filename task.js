@@ -4,7 +4,7 @@ const arr = ["Karthika","Ashida","Sisira"]
 arr.push("Nayana")
 console.log(arr)
 
-//remove element (using pop)
+//remove  element (using pop)
 arr.pop()
 console.log(arr)
 

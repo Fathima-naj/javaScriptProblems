@@ -14,7 +14,10 @@ covid_data = [[1, 'ernakulam', 34000, 2000, 23000, 20000, 2000],
 
 // district having highest +ve cases
 a= covid_data.reduce((d1,d2) => d1[2] > d2[2] ? d1 : d2);
-console.log(a[1])
+console.log(a[1])  
+
+
+
 
 
 
@@ -24,6 +27,12 @@ console.log(a[1])
 // district having highest fisrt dose vaccine
 b= covid_data.reduce((d1,d2) => d1[5] > d2[5] ? d1 : d2);
 console.log(b[1])
+
+
+
+
+
+
 
 
 
@@ -50,9 +59,13 @@ console.log(covid_data)
 
 
 
+
 //districts with +ve case is < 30000
 d = covid_data.filter(d=> d[2] <30000)
 console.log(d)
+
+
+
 
 
 
@@ -104,6 +117,17 @@ console.log(covid_data.reduce((a,b)=>a + b[3], 0))
 
 // Print total number of cured cases
 console.log(covid_data.reduce((a,b) => a + b[4], 0))
+
+
+
+
+
+
+
+
+
+
+
 
 
 

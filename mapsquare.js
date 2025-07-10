@@ -10,3 +10,4 @@ console.log(square);
 
 let average = square.reduce((acc,cur) => acc + cur, 0)/nums.length;
 console.log(average);
+

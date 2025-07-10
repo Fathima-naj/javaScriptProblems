@@ -165,3 +165,5 @@ console.log(debitTransactions);
 
 //print transaction history of 1005
 console.log(accounts.find(d => d.acno === 1005).transaction);
+
+

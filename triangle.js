@@ -8,10 +8,21 @@ function triangle(x,y,z){
     console.log("Isoceles Triangle")
 
 
-    //Otherwise scelene triangle
+    //Otherwise scalene triangle
     else
     console.log("Scalene Triangle")
 }
 
 
 console.log(triangle(10,20,30))
+
+
+// Equilateral Triangle:
+// All three sides are of equal length. 
+
+
+// Isosceles Triangle:
+// Two sides are of equal length.
+
+// Scalene Triangle:
+// No sides are of equal length.

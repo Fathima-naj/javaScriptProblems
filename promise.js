@@ -1,4 +1,5 @@
 /// Promise in JavaScript
+
 //It has two possible outcomes - resolve for success and reject for failure
 
 const myPromise = new Promise((resolve, reject) => {

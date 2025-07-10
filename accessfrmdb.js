@@ -11,10 +11,12 @@ function accexist(accno){
     return db.some(x => x.accno === accno);
 };
 
-console.log(accexist(1000));
-console.log(accexist(1005));
+console.log(accexist(1000));   // true
+console.log(accexist(1005));  // false
 
 // The some method returns true if atleast one element
+
+
 
 
 

@@ -6,5 +6,8 @@ function findSecondLargest(arr) {
     return secondMax;
   }
   
+
+
   const arr = [12, 35, 1, 10, 34, 1];
+
   console.log(findSecondLargest(arr));

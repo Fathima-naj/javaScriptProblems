@@ -8,7 +8,7 @@ var arr= [[1,2,1,24],
 
 
 for(var i in arr){
-    console.log(`row${i}`)
+    console.log(`row ${i}`)
     for(var j in arr[i]){
         console.log(arr[i][j])
     }

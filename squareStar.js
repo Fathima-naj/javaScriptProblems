@@ -16,6 +16,19 @@ console.log(str);
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 ///Hollow square star pattern program
 
 const m =5;

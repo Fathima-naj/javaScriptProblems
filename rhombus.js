@@ -1,4 +1,4 @@
-//rombus
+//rhombus
 
 const n = 5;
 let str = '';
@@ -19,7 +19,16 @@ for (let i = 1; i <=n; i++) {
 console.log(str);
 
 
-//hollow rhomus
+
+
+
+
+
+
+
+
+
+//hollow rhombus
 
 const n1 = 5;
 let str1 ='';
@@ -45,6 +54,11 @@ for (let i = 1; i <=n1; i++) {
 console.log(str1);
 
 
+
+
+
+
+
 //mirrored rhombus
 
 const n3 = 5;
@@ -65,8 +79,16 @@ for (let i = n3; i >=1; i--) {
 }
 console.log(str3);
 
-//mirrored hollow rhombus
 
+
+
+
+
+
+
+
+
+//mirrored hollow rhombus
 
 const n4 = 5;
 let str4 ='';

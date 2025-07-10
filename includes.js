@@ -8,6 +8,8 @@ console.log(array1.includes(2));
 console.log(array1.includes(10));
 //expected output: false
 
+
+
 const pets = ['cat','dog','bat'];
 
 console.log(pets.includes('cat'));

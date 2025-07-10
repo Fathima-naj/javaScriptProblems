@@ -1,9 +1,9 @@
 // Registration Eligibility Check
 
-a = 18
-b = 25
-c = 360
-d = 450
+a = 19
+b = 27
+c = 34
+d = 40
 
 if (a <= 18 && b <= 25 || c <= 35 && d <= 40) {
     console.log("ready to register")

@@ -20,5 +20,14 @@ function calculatesupply(age, lays){
 }
 console.log(calculatesupply(24, 10))
 
-// tou will need 277400 lays
-//to last until 100 years and total amount 277400
+// You will need 2,77400 lays
+//to last until 100 years and total amount 27,74000
+
+
+// //For calculatesupply(24, 10):
+
+// lays per day = 10
+// years left to live = 100 - 24 = 76
+// lays per year = 10 * 365 = 3650
+// total lays needed = 3650 * 76 = 2,77400
+// total amount needed = 277400 * 10 = 27,74000
