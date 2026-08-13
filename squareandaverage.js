@@ -1,16 +1,14 @@
 // Calculate the average value of the square numbers in an array
 
-let num = [25,45,55,77,88,99];
+let num = [25, 45, 55, 77, 88, 99];
 
-const square=num.map(num=> num * num);
+const square = num.map(num => num * num);
 
 console.log(square);
 
-let average=square.reduce((acc,cur) => acc+cur,0)/num.length;
+let average = square.reduce((acc, cur) => acc + cur, 0) / num.length;
 
-console.log("average : "+average);
-
-
+console.log("average : " + average);
 
 
 
@@ -29,7 +27,9 @@ console.log("average : "+average);
 
 
 
-// .map() is used to create a new array where 
+
+
+// .map() is used to create a new array where
 // each element is the square of the corresponding element in num.
 
 // Iteration of .map():
@@ -62,5 +62,5 @@ console.log("average : "+average);
 // 6th	               19348	                    9801                	29149
 // Final sum = 29149
 
-// The final sum is divided by num.length (6) 
+// The final sum is divided by num.length (6)
 // to get the average value of the square numbers in the array.

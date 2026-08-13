@@ -30,6 +30,11 @@ console.log(a1);
 
 
 
+
+
+
+
+
 // Explanation:
 // a.split(' ')
 

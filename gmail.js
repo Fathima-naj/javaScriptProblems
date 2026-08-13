@@ -1,16 +1,16 @@
-//Gmail validation
+//Gmail validation 
 
-function gmail(gmail){
-    return gmail.endsWith("@gmail.com")? "valid gmail" : "try again"
+function gmail(gmail) {
+    return gmail.endsWith("@gmail.com") ? "valid gmail" : "try again"
 }
 
 console.log(gmail("apple"))  //try again
 console.log(gmail("amal@gmail.com"))  //valid gmail
 
 
-////Another method
-function isGmail(email){
-    
+////Another method using regex
+function isGmail(email) {
+
     const re = /^[^\s@]+@gmail\.com$/;
     // Breakdown of the Regex Pattern
     //  /^[^\s@]+@gmail\.com$/
@@ -22,8 +22,6 @@ function isGmail(email){
     // $ → End of the string.
     //   / Ensures there are no extra characters after "@gmail.com".
 
-
-    
     return re.test(email);
 }
 

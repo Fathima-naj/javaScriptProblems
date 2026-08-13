@@ -9,3 +9,7 @@ console.log("our company is"+" "+company+","+place)
 
 //concatination using back tick key
 console.log(`our company is ${company},${place}`)
+
+
+
+

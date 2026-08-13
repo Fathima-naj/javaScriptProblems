@@ -28,14 +28,10 @@ console.log(a[1])
 
 
 
-
-
 //2-Which district has the highest rainfall in the first half of the year?
 
 b= rainfall_data.reduce((d1,d2) => d1[5] > d2[5] ? d1 : d2);
 console.log(b[1])
-
-
 
 
 
@@ -56,15 +52,9 @@ console.log(rainfall_data)
 
 
 
-
 //5-List the districts where total rainfall is less than 300 mm?
 
-z =rainfall_data.filter(e => e[2] < 300)
-console.log(z[1])
-
-
-
-
+console.log(rainfall_data.filter(e => e[2] < 300).map(e => e[1]))
 
 
 
@@ -76,11 +66,8 @@ console.log(rainfall_data)
 
 
 
-
 //7-Print the details of the district 'thrissur'?
 console.log(rainfall_data.filter(e => e[1] == 'thrissur'))
-
-
 
 
 
@@ -89,17 +76,9 @@ console.log(rainfall_data.reduce((a,b)=>a + b[3], 0))
 
 
 
-
-
-
-
-
-
 //9-Print the total number of sunny days across all districts?
 
 console.log(rainfall_data.reduce((a,b)=>a + b[4], 0))
-
-
 
 
 

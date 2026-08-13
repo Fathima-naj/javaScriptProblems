@@ -1,8 +1,8 @@
-//Assignment operator =
+//    =  Assignment operator 
 
-// == equalto equalto
+//   == equalto equalto
 
-// === strictly equalto
+//   === strictly equalto
 
 
 
@@ -10,14 +10,14 @@
 var a1 = 2;
 var b1 = 5;
 var c1 = a1 + b1;
-console.log(c1)
+console.log(c1) // 7
 
 
 
 
 // == equalto equalto
 let a = 10;
-let b = 10;
+let b = '10';
 let c = -10;
 
 console.log(a == b);
@@ -41,7 +41,25 @@ let c2 = 10;
 console.log(a2 === b2);
 //output:false;
 
+
 console.log(a2 === c2);
 //output:true;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

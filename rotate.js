@@ -14,13 +14,6 @@ function rotateArray(arr) {
   console.log(rotatedArray);
 
 
-
-
-
-
-  
-
-
   
 
 
@@ -42,3 +35,6 @@ function rotateArray(arr) {
 // Returning the rotated array
 
 // The function modifies the original array and returns the rotated version.
+
+
+

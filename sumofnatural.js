@@ -5,8 +5,8 @@ function findSum(n) {
         sum = sum + i;
     }
     return sum;
- }
- console.log(findSum(5));
+}
+console.log(findSum(5));
 
- // 1, 2, 3, 4 ,5 
- // 1+2+3+4+5 = 15
+// 1, 2, 3, 4 ,5
+// 1+2+3+4+5 = 15
